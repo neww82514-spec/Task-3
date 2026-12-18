@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบลงทะเบียนนักศึกษาใหม่</title>
+
+    <!-- เชื่อมโยงไฟล์ CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>ระบบลงทะเบียน<span>นักศึกษาใหม่</span></h1>
+        <p>กรุณากรอกข้อมูลให้ครบถ้วนเพื่อสมัครเป็นนักศึกษาใหม่</p>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <form>
+
+                <!-- หมวดที่ 1 -->
+                <fieldset>
+                    <legend>หมวดที่ 1: ข้อมูลการเข้าสู่ระบบ</legend>
+
+                    <div class="form-group">
+                        <label for="username">ชื่อผู้ใช้ (Username) <span>*</span></label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">รหัสผ่าน (Password) <span>*</span></label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                </fieldset>
+
+                <!-- หมวดที่ 2 -->
+                <fieldset>
+                    <legend>หมวดที่ 2: ข้อมูลส่วนตัว</legend>
+
+                    <div class="form-group">
+                        <label for="fullname">ชื่อ-นามสกุล</label>
+                        <input type="text" id="fullname" name="fullname"
+                        placeholder="เช่น นายสมชาย ใจดี">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">อีเมล</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthdate">วัน/เดือน/ปีเกิด</label>
+                        <input type="date" id="birthdate" name="birthdate">
+                    </div>
+
+                    <div class="form-group">
+                        <label>เพศ</label>
+                        <div class="choice-group">
+                            <label><input type="radio" name="gender" value="male"> ชาย</label>
+                            <label><input type="radio" name="gender" value="female"> หญิง</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- หมวดที่ 3 -->
+                <fieldset>
+                    <legend>หมวดที่ 3: ข้อมูลการศึกษาและอื่นๆ</legend>
+
+                    <div class="form-group">
+                        <label for="level">ระดับชั้น</label>
+                        <select id="level" name="level">
+                            <option value="ปวช.1">ปวช.1</option>
+                            <option value="ปวช.2">ปวช.2</option>
+                            <option value="ปวช.3">ปวช.3</option>
+                            <option value="ปวส.1">ปวส.1</option>
+                            <option value="ปวส.2">ปวส.2</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>ความสนใจเพิ่มเติม</label>
+                        <div class="choice-group">
+                            <label><input type="checkbox" name="interest" value="Web Design"> Web Design</label>
+                            <label><input type="checkbox" name="interest" value="Database"> Database</label>
+                            <label><input type="checkbox" name="interest" value="Coding"> Coding</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">ที่อยู่ปัจจุบัน</label>
+                        <textarea id="address" name="address" rows="4" cols="50"></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- ปุ่มดำเนินการ -->
+                <div class="button-group">
+                    <button type="submit" class="btn-submit">ลงทะเบียน</button>
+                    <button type="reset" class="btn-reset">ล้างข้อมูล</button>
+                </div>
+
+            </form>
+        </div>
+    </main>
+
+    <footer id="main-footer">
+        <p>สงวนลิขสิทธิ์ 2026 แผนกวิชาเทคโนโลยีสารสนเทศ</p>
+        <p>วิทยาลัยเทคนิคสุราษฎร์ธานี</p>
+    </footer>
+
+</body>
+</html>
